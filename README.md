@@ -96,6 +96,6 @@ Transactions are stored in `toll_transactions.csv` in the current working direct
 - A future version could add administrator login, multiple toll plazas and stronger input validation.
 
 ## 10. Author
-**Name:** Add your name  
+**Name:** Varad Maythla 
 **Course:** B.Tech CSE (AI & ML)  
 **Subject:** Programming for Problem Solving
